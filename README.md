@@ -44,6 +44,7 @@ MERN stack pizza delivery application built during my Oasis Infobyte internship 
 
 ## 📫 Connect
 
+- Portfolio: [pranav17-r.github.io](https://pranav17-r.github.io/)
 - LinkedIn: [pranav-raut](https://linkedin.com/in/pranav-raut-2a2038295)
 - Email: pranavraut9220@gmail.com
 - Location: Nashik, Maharashtra, India
