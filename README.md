@@ -7,7 +7,7 @@ I build full-stack web applications with the MERN stack and AI systems with Pyth
 ## 🚀 Featured Projects
 
 ### 🛡️ [Zero-Day Malware Detection](https://github.com/Pranav17-R/Zero-Day-Malware-Detection)
-Hybrid deep-learning system that converts files to grayscale byte-images and classifies them with a **CNN (PyTorch)** trained on 25 Malimg malware families + Benign, while a **convolutional autoencoder** trained only on benign files flags zero-day malware by reconstruction error. **96.5% accuracy · 100% malware recall · 95.0% specificity.** FastAPI backend + React/TypeScript dashboard with explainability heatmaps.
+Hybrid deep-learning system that converts files to grayscale byte-images and classifies them with a **CNN (PyTorch)** trained on 25 Malimg malware families + Benign, while a **convolutional autoencoder** trained only on benign files flags zero-day malware by reconstruction error. **96.4% known-family accuracy · 87.3% zero-day accuracy on unseen families.** FastAPI backend + React/TypeScript dashboard with explainability heatmaps.
 [Live Demo](https://zero-day-ev06.onrender.com/)
 
 ### 🎙️ [CarePoint ClinicLine — Voice AI Receptionist](https://github.com/Pranav17-R/voice-agent-receptionist)
